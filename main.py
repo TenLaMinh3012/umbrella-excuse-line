@@ -3,7 +3,7 @@
 import os
 
 PARTS = [
-    "I survived a hundred drizzles for you, but you pointed me into a sideways storm outside your office and expected loyalty, so I flipped to show you what your deadline felt like.",
+    "I did not break, I retired mid-puddle after you sprinted for the bus holding me like a sword and the wind finally accepted my two weeks' notice.",
 ]
 
 
