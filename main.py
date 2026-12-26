@@ -3,7 +3,7 @@
 import os
 
 PARTS = [
-    "I did not break, I retired mid-puddle after you sprinted for the bus holding me like a sword and the wind finally accepted my two weeks' notice.",
+    "In my defense, you bought me for six pounds at a petrol station, left me wet in the car all summer, then acted betrayed when one gust filed my resignation.",
 ]
 
 
